@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>FLCRP Results</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 18px; }
+    .container { max-width: 980px; margin: auto; }
+    .stats { margin-bottom: 12px; }
+    img { border:1px solid #ddd; background:white; padding:6px; display:block; }
+    a.button { display:inline-block; margin-top:10px; padding:8px 12px; background:#1976d2; color:white; text-decoration:none; border-radius:4px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>WSN Simulation Results</h1>
+    <div class="stats">
+      <p><strong>Nodes:</strong> {{ stats.node_count }}</p>
+      <p><strong>Cluster heads (ids):</strong> {{ stats.cluster_heads }}</p>
+      <p><strong>Number of CHs:</strong> {{ stats.num_ch }}</p>
+      <p><strong>Avg energy:</strong> {{ stats.avg_energy }}</p>
+      <p><strong>Avg suitability:</strong> {{ stats.avg_suitability }}</p>
+    </div>
+
+    <div class="plot">
+      <img src="/{{ plot_path }}" alt="WSN topology">
+    </div>
+
+    <a class="button" href="/">Run Another Simulation</a>
+  </div>
+</body>
+</html>
